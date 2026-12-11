@@ -9,7 +9,7 @@ a{color:#E72245}
 .top .in{max-width:1180px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .top img{height:46px}
 .top nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
-.top nav a{text-decoration:none;color:#2A2038;font-size:15px;padding:8px 14px;border-radius:100px}
+.top nav a{text-decoration:none;color:#2A2038;font-size:14px;padding:8px 10px;border-radius:100px;white-space:nowrap}
 .top nav a:hover{background:#E8D5FF}
 .top nav a.on{background:#E72245;color:#fff}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
@@ -47,6 +47,13 @@ a.card .go{display:inline-block;margin-top:14px;font-weight:700;font-size:15px}
 .step .why{background:#E72245;color:#fff;border-radius:18px;padding:14px 20px;margin-top:14px;font-size:16px}
 .step .why b{letter-spacing:.06em;text-transform:uppercase;font-size:12px;color:#FFC4D0;display:block;margin-bottom:2px}
 .step img{width:100%;display:block;border-top:1px solid #E8D5FF;cursor:zoom-in}
+.shots{display:flex;flex-wrap:wrap;gap:18px;padding:20px 30px 28px;border-top:1px solid #E8D5FF;align-items:flex-start}
+.shots .shot{margin:0;flex:1 1 100%;background:#FAF5FF;border:1px solid #E8D5FF;border-radius:16px;overflow:hidden}
+.shots .shot.half{flex:1 1 420px;max-width:calc(50% - 9px)}
+.shots .shot img{border-top:0;border-bottom:1px solid #E8D5FF}
+.shot figcaption{font-size:14px;color:#6B6480;padding:10px 16px 14px;line-height:1.4}
+.btn+.btn{margin-left:10px}
+@media(max-width:800px){.shots{padding:16px}.shots .shot.half{flex:1 1 100%;max-width:100%}}
 table{width:100%;border-collapse:separate;border-spacing:0 10px;font-size:16px}
 th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8E7BA8;padding:0 18px}
 td{background:#fff;padding:14px 18px;vertical-align:top}
